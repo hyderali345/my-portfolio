@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Background Color Changer</title>
+</head>
+<style>
+    body {
+    text-align: center;
+    padding: 100px;
+    background-color: hwb(198 59% 19%);
+   
+}
+    
+</style>
+
+
+<h2>Project 2: Background Color Changer</h2>
+
+<input type="color" onchange="changeColor(this.value)">
+
+<script>
+function changeColor(color) {
+  document.body.style.backgroundColor = color;
+}
+</script>
+</body>
+</html>

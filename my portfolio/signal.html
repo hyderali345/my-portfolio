@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Traffic Signal</title>
+</head>
+<body>
+
+<h2>Project 8: Traffic Signal</h2>
+
+<div id="red">RED</div>
+<div id="yellow">YELLOW</div>
+<div id="green">GREEN</div>
+
+<script>
+let lights = ["red", "yellow", "green"];
+let i = 0;
+
+setInterval(() => {
+  lights.forEach(l => document.getElementById(l).style.color = "black");
+  document.getElementById(lights[i]).style.color = lights[i];
+  i = (i + 1) % 3;
+}, 2000);
+</script>
+
+</body>
+</html>

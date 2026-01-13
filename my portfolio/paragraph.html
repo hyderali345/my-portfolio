@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>JS Add Paragraph</title>
+</head>
+<style>
+    body {
+    text-align: center;
+    padding: 50px;
+    background-color: #3dca12;
+}
+
+button{
+ background-color: aquamarine;
+ padding:10px;
+ font-size:20px;
+ border: #c33d3d 2px solid;
+}
+</style>
+<body>
+
+
+<h2>Project 1: Add Paragraph Using JS</h2>
+
+<div id="box"></div>
+
+<button onclick="addText()">Add Text</button>
+
+<script>
+function addText() {
+  let p = document.createElement("p");
+  p.innerText = "This paragraph is added using JavaScript";
+  document.getElementById("box").appendChild(p);
+}
+</script>
+
+</body>
+</html>

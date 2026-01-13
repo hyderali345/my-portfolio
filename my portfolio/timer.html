@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Timer</title>
+</head>
+<body>
+  <style>
+    body {
+    text-align: center;
+    padding: 100px;
+    background-color: lab(65.58% -1.23 -1.03);
+    }
+  </style>
+
+<h2>Project 7: Timer</h2>
+
+<input type="number" id="time" value="10">
+<button onclick="start()">Start</button>
+
+<p id="show"></p>
+
+<script>
+let t;
+
+function start() {
+  let sec = document.getElementById("time").value;
+  t = setInterval(() => {
+    document.getElementById("show").innerText = sec;
+    sec--;
+    if (sec < 0) clearInterval(t);
+  }, 1000);
+}
+</script>
+
+</body>
+</html>
